@@ -14,7 +14,7 @@ Eine Reise ins Herz der digitalen Welt: vom einzelnen Atom durch Chip und Server
 | **Im Meer** | Tauchgang im Atlantik zum Seekabel, Verstärker, Kabel im Schnitt mit Glasfasern |
 | **Beim Menschen** | Funkmast, Brauhaus, Stammtisch, Smartphone mit der Startseite von btm404 |
 | **Die Welt** | Schneekugel mit 527 Seekabelsystemen, Rechenzentren und 16.760 Satelliten auf ihren Bahnen; Kabel antippen zeigt Name, Jahr und Länge |
-| **Reise abspielen** | Vorführung von rund dreieinhalb Minuten ohne Bedienung, auf großen Bildschirmen im Vollbild |
+| **Reise abspielen** | Vorführung von rund neuneinhalb Minuten durch 28 Stationen mit Zeit zum Lesen; Tippen oder Leertaste hält an, vor und zurück je Station, nach „Beenden“ weiter an derselben Stelle; auf großen Bildschirmen im Vollbild |
 | **Mitmachen** | Transistor schalten, Beschleuniger zerlegen, in RAM- und Flash-Zelle eintauchen, mit einer Antwort von Virginia bis aufs Handy fahren, Zeitlupe |
 | **Wie ist das entstanden?** | Wie die Anwendung entstanden ist |
 | **Chef kommt** | Der rote Knopf oben zeigt sofort eine Tabelle; „Zurück“ oder Esc bringt Dich wieder auf die Reise |
